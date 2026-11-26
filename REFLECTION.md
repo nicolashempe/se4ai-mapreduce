@@ -1,8 +1,11 @@
 # Reflection
 
-Name:
+Name: Nicolas Ernesto Hempe Ardila
 
 Answer each question in 2–3 sentences.
+
+Which hour has the peak, and how big is it?
+15          102.4
 
 **1. In Task 1, what did the shuffle do with the pairs your mapper produced? Why can the reducer only run once all mappers have finished?**
 
